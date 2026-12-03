@@ -1,0 +1,18 @@
+# Bundler / build artifacts
+/.bundle/
+/vendor/bundle
+/pkg/
+*.gem
+
+# Test and documentation output
+/coverage/
+/doc/
+/.yardoc/
+/_yardoc/
+/tmp/
+/test/tmp/
+
+# Editors and OS
+.DS_Store
+.byebug_history
+.irb_history

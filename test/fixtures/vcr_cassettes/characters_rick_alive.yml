@@ -1,0 +1,179 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: https://rickandmortyapi.com/api/character?name=rick&status=alive
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - application/json
+      User-Agent:
+      - rick_and_morty-ruby/0.2.0
+      Host:
+      - rickandmortyapi.com
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Thu, 03 Dec 2026 04:11:22 GMT
+      Content-Type:
+      - application/json; charset=utf-8
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - keep-alive
+      Server:
+      - cloudflare
+      X-Xss-Protection:
+      - 1; mode=block
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Access-Control-Allow-Origin:
+      - "*"
+      Etag:
+      - W/"2d39-/yT6JQRJMhyFXpy2sWNwfHOugNU"
+      X-Proxy-Cache:
+      - MISS
+      Cache-Control:
+      - public, max-age=7776000, immutable
+      X-Frame-Options:
+      - SAMEORIGIN
+      Age:
+      - '283959'
+      Cf-Cache-Status:
+      - HIT
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=%2FlwkCygBlbcPvHxiAMhQk9eiDYZWQcHoEFjU5qlQ8Y5lnHwY9Ln1qLkNROuuInhv6KS5seYVpae6kMZ4tw6aKx2%2B9jx4v8rnLKA44Dv5SYxB2qmXSqfJCpKkAGQn4RYMOMX00uzuxlamw5DRWS7QSTky"}]}'
+      Expect-Ct:
+      - max-age=86400, enforce
+      Referrer-Policy:
+      - same-origin
+      X-Content-Type-Options:
+      - nosniff
+      Cf-Ray:
+      - a63fba179bb7c514-DFW
+      Alt-Svc:
+      - h3=":443"; ma=86400
+    body:
+      encoding: ASCII-8BIT
+      string: '{"info":{"count":29,"pages":2,"next":"https://rickandmortyapi.com/api/character?page=2&name=rick&status=alive","prev":null},"results":[{"id":1,"name":"Rick
+        Sanchez","status":"Alive","species":"Human","type":"","gender":"Male","origin":{"name":"Earth
+        (C-137)","url":"https://rickandmortyapi.com/api/location/1"},"location":{"name":"Citadel
+        of Ricks","url":"https://rickandmortyapi.com/api/location/3"},"image":"https://rickandmortyapi.com/api/character/avatar/1.jpeg","episode":["https://rickandmortyapi.com/api/episode/1","https://rickandmortyapi.com/api/episode/2","https://rickandmortyapi.com/api/episode/3","https://rickandmortyapi.com/api/episode/4","https://rickandmortyapi.com/api/episode/5","https://rickandmortyapi.com/api/episode/6","https://rickandmortyapi.com/api/episode/7","https://rickandmortyapi.com/api/episode/8","https://rickandmortyapi.com/api/episode/9","https://rickandmortyapi.com/api/episode/10","https://rickandmortyapi.com/api/episode/11","https://rickandmortyapi.com/api/episode/12","https://rickandmortyapi.com/api/episode/13","https://rickandmortyapi.com/api/episode/14","https://rickandmortyapi.com/api/episode/15","https://rickandmortyapi.com/api/episode/16","https://rickandmortyapi.com/api/episode/17","https://rickandmortyapi.com/api/episode/18","https://rickandmortyapi.com/api/episode/19","https://rickandmortyapi.com/api/episode/20","https://rickandmortyapi.com/api/episode/21","https://rickandmortyapi.com/api/episode/22","https://rickandmortyapi.com/api/episode/23","https://rickandmortyapi.com/api/episode/24","https://rickandmortyapi.com/api/episode/25","https://rickandmortyapi.com/api/episode/26","https://rickandmortyapi.com/api/episode/27","https://rickandmortyapi.com/api/episode/28","https://rickandmortyapi.com/api/episode/29","https://rickandmortyapi.com/api/episode/30","https://rickandmortyapi.com/api/episode/31","https://rickandmortyapi.com/api/episode/32","https://rickandmortyapi.com/api/episode/33","https://rickandmortyapi.com/api/episode/34","https://rickandmortyapi.com/api/episode/35","https://rickandmortyapi.com/api/episode/36","https://rickandmortyapi.com/api/episode/37","https://rickandmortyapi.com/api/episode/38","https://rickandmortyapi.com/api/episode/39","https://rickandmortyapi.com/api/episode/40","https://rickandmortyapi.com/api/episode/41","https://rickandmortyapi.com/api/episode/42","https://rickandmortyapi.com/api/episode/43","https://rickandmortyapi.com/api/episode/44","https://rickandmortyapi.com/api/episode/45","https://rickandmortyapi.com/api/episode/46","https://rickandmortyapi.com/api/episode/47","https://rickandmortyapi.com/api/episode/48","https://rickandmortyapi.com/api/episode/49","https://rickandmortyapi.com/api/episode/50","https://rickandmortyapi.com/api/episode/51"],"url":"https://rickandmortyapi.com/api/character/1","created":"2017-11-04T18:48:46.250Z"},{"id":48,"name":"Black
+        Rick","status":"Alive","species":"Human","type":"","gender":"Male","origin":{"name":"unknown","url":""},"location":{"name":"Citadel
+        of Ricks","url":"https://rickandmortyapi.com/api/location/3"},"image":"https://rickandmortyapi.com/api/character/avatar/48.jpeg","episode":["https://rickandmortyapi.com/api/episode/22","https://rickandmortyapi.com/api/episode/28"],"url":"https://rickandmortyapi.com/api/character/48","created":"2017-11-05T11:15:26.044Z"},{"id":72,"name":"Cool
+        Rick","status":"Alive","species":"Human","type":"","gender":"Male","origin":{"name":"Earth
+        (K-83)","url":"https://rickandmortyapi.com/api/location/26"},"location":{"name":"Citadel
+        of Ricks","url":"https://rickandmortyapi.com/api/location/3"},"image":"https://rickandmortyapi.com/api/character/avatar/72.jpeg","episode":["https://rickandmortyapi.com/api/episode/28"],"url":"https://rickandmortyapi.com/api/character/72","created":"2017-11-30T11:41:11.542Z"},{"id":74,"name":"Cop
+        Rick","status":"Alive","species":"Human","type":"","gender":"Male","origin":{"name":"unknown","url":""},"location":{"name":"Citadel
+        of Ricks","url":"https://rickandmortyapi.com/api/location/3"},"image":"https://rickandmortyapi.com/api/character/avatar/74.jpeg","episode":["https://rickandmortyapi.com/api/episode/28"],"url":"https://rickandmortyapi.com/api/character/74","created":"2017-11-30T11:48:18.950Z"},{"id":78,"name":"Cowboy
+        Rick","status":"Alive","species":"Human","type":"","gender":"Male","origin":{"name":"unknown","url":""},"location":{"name":"Citadel
+        of Ricks","url":"https://rickandmortyapi.com/api/location/3"},"image":"https://rickandmortyapi.com/api/character/avatar/78.jpeg","episode":["https://rickandmortyapi.com/api/episode/10","https://rickandmortyapi.com/api/episode/28"],"url":"https://rickandmortyapi.com/api/character/78","created":"2017-11-30T14:15:18.347Z"},{"id":220,"name":"Mega
+        Fruit Farmer Rick","status":"Alive","species":"Human","type":"","gender":"Male","origin":{"name":"unknown","url":""},"location":{"name":"Citadel
+        of Ricks","url":"https://rickandmortyapi.com/api/location/3"},"image":"https://rickandmortyapi.com/api/character/avatar/220.jpeg","episode":["https://rickandmortyapi.com/api/episode/28"],"url":"https://rickandmortyapi.com/api/character/220","created":"2017-12-30T14:35:30.736Z"},{"id":265,"name":"Pickle
+        Rick","status":"Alive","species":"unknown","type":"Pickle","gender":"Male","origin":{"name":"Earth
+        (C-137)","url":"https://rickandmortyapi.com/api/location/1"},"location":{"name":"Earth
+        (Replacement Dimension)","url":"https://rickandmortyapi.com/api/location/20"},"image":"https://rickandmortyapi.com/api/character/avatar/265.jpeg","episode":["https://rickandmortyapi.com/api/episode/24"],"url":"https://rickandmortyapi.com/api/character/265","created":"2017-12-31T13:47:10.617Z"},{"id":267,"name":"Plumber
+        Rick","status":"Alive","species":"Human","type":"","gender":"Male","origin":{"name":"unknown","url":""},"location":{"name":"Citadel
+        of Ricks","url":"https://rickandmortyapi.com/api/location/3"},"image":"https://rickandmortyapi.com/api/character/avatar/267.jpeg","episode":["https://rickandmortyapi.com/api/episode/28"],"url":"https://rickandmortyapi.com/api/character/267","created":"2017-12-31T13:50:57.337Z"},{"id":288,"name":"Rick
+        D716-B","status":"Alive","species":"Human","type":"","gender":"Male","origin":{"name":"Earth
+        (D716-B)","url":"https://rickandmortyapi.com/api/location/60"},"location":{"name":"Citadel
+        of Ricks","url":"https://rickandmortyapi.com/api/location/3"},"image":"https://rickandmortyapi.com/api/character/avatar/288.jpeg","episode":["https://rickandmortyapi.com/api/episode/28"],"url":"https://rickandmortyapi.com/api/character/288","created":"2017-12-31T19:55:25.101Z"},{"id":289,"name":"Rick
+        D716-C","status":"Alive","species":"Human","type":"","gender":"Male","origin":{"name":"Earth
+        (D716-C)","url":"https://rickandmortyapi.com/api/location/61"},"location":{"name":"Citadel
+        of Ricks","url":"https://rickandmortyapi.com/api/location/3"},"image":"https://rickandmortyapi.com/api/character/avatar/289.jpeg","episode":["https://rickandmortyapi.com/api/episode/28"],"url":"https://rickandmortyapi.com/api/character/289","created":"2017-12-31T19:57:36.546Z"},{"id":291,"name":"Rick
+        J-22","status":"Alive","species":"Human","type":"","gender":"Male","origin":{"name":"Earth
+        (J-22)","url":"https://rickandmortyapi.com/api/location/62"},"location":{"name":"Citadel
+        of Ricks","url":"https://rickandmortyapi.com/api/location/3"},"image":"https://rickandmortyapi.com/api/character/avatar/291.jpeg","episode":["https://rickandmortyapi.com/api/episode/28"],"url":"https://rickandmortyapi.com/api/character/291","created":"2017-12-31T20:16:52.337Z"},{"id":292,"name":"Rick
+        K-22","status":"Alive","species":"Human","type":"","gender":"Male","origin":{"name":"Earth
+        (K-22)","url":"https://rickandmortyapi.com/api/location/52"},"location":{"name":"Earth
+        (Replacement Dimension)","url":"https://rickandmortyapi.com/api/location/20"},"image":"https://rickandmortyapi.com/api/character/avatar/292.jpeg","episode":["https://rickandmortyapi.com/api/episode/28"],"url":"https://rickandmortyapi.com/api/character/292","created":"2017-12-31T20:20:40.484Z"},{"id":328,"name":"Slow
+        Rick","status":"Alive","species":"Human","type":"","gender":"Male","origin":{"name":"unknown","url":""},"location":{"name":"Citadel
+        of Ricks","url":"https://rickandmortyapi.com/api/location/3"},"image":"https://rickandmortyapi.com/api/character/avatar/328.jpeg","episode":["https://rickandmortyapi.com/api/episode/28"],"url":"https://rickandmortyapi.com/api/character/328","created":"2018-01-10T16:14:16.331Z"},{"id":345,"name":"Teacher
+        Rick","status":"Alive","species":"Human","type":"","gender":"Male","origin":{"name":"unknown","url":""},"location":{"name":"Citadel
+        of Ricks","url":"https://rickandmortyapi.com/api/location/3"},"image":"https://rickandmortyapi.com/api/character/avatar/345.jpeg","episode":["https://rickandmortyapi.com/api/episode/28"],"url":"https://rickandmortyapi.com/api/character/345","created":"2018-01-10T17:33:23.437Z"},{"id":381,"name":"Woman
+        Rick","status":"Alive","species":"Alien","type":"Chair","gender":"Female","origin":{"name":"unknown","url":""},"location":{"name":"unknown","url":""},"image":"https://rickandmortyapi.com/api/character/avatar/381.jpeg","episode":["https://rickandmortyapi.com/api/episode/10"],"url":"https://rickandmortyapi.com/api/character/381","created":"2018-01-10T19:46:00.622Z"},{"id":472,"name":"Baby
+        Rick","status":"Alive","species":"Human","type":"Clone","gender":"Male","origin":{"name":"Citadel
+        of Ricks","url":"https://rickandmortyapi.com/api/location/3"},"location":{"name":"Citadel
+        of Ricks","url":"https://rickandmortyapi.com/api/location/3"},"image":"https://rickandmortyapi.com/api/character/avatar/472.jpeg","episode":["https://rickandmortyapi.com/api/episode/28"],"url":"https://rickandmortyapi.com/api/character/472","created":"2018-05-22T17:11:53.084Z"},{"id":477,"name":"Hairdresser
+        Rick","status":"Alive","species":"Human","type":"","gender":"Male","origin":{"name":"unknown","url":""},"location":{"name":"Citadel
+        of Ricks","url":"https://rickandmortyapi.com/api/location/3"},"image":"https://rickandmortyapi.com/api/character/avatar/477.jpeg","episode":["https://rickandmortyapi.com/api/episode/28"],"url":"https://rickandmortyapi.com/api/character/477","created":"2018-05-22T17:19:36.127Z"},{"id":478,"name":"Journalist
+        Rick","status":"Alive","species":"Human","type":"","gender":"Male","origin":{"name":"unknown","url":""},"location":{"name":"Citadel
+        of Ricks","url":"https://rickandmortyapi.com/api/location/3"},"image":"https://rickandmortyapi.com/api/character/avatar/478.jpeg","episode":["https://rickandmortyapi.com/api/episode/28"],"url":"https://rickandmortyapi.com/api/character/478","created":"2018-05-22T17:22:18.417Z"},{"id":482,"name":"Secret
+        Service Rick","status":"Alive","species":"Human","type":"","gender":"Male","origin":{"name":"unknown","url":""},"location":{"name":"Citadel
+        of Ricks","url":"https://rickandmortyapi.com/api/location/3"},"image":"https://rickandmortyapi.com/api/character/avatar/482.jpeg","episode":["https://rickandmortyapi.com/api/episode/28"],"url":"https://rickandmortyapi.com/api/character/482","created":"2018-05-22T17:32:32.561Z"},{"id":483,"name":"Steve
+        Jobs Rick","status":"Alive","species":"Human","type":"","gender":"Male","origin":{"name":"unknown","url":""},"location":{"name":"Citadel
+        of Ricks","url":"https://rickandmortyapi.com/api/location/3"},"image":"https://rickandmortyapi.com/api/character/avatar/483.jpeg","episode":["https://rickandmortyapi.com/api/episode/28"],"url":"https://rickandmortyapi.com/api/character/483","created":"2018-05-22T17:33:33.815Z"}]}'
+  recorded_at: Thu, 03 Dec 2026 04:11:22 GMT
+- request:
+    method: get
+    uri: https://rickandmortyapi.com/api/character?name=rick&page=2&status=alive
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - application/json
+      User-Agent:
+      - rick_and_morty-ruby/0.2.0
+      Host:
+      - rickandmortyapi.com
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Thu, 03 Dec 2026 04:11:22 GMT
+      Content-Type:
+      - application/json; charset=utf-8
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - keep-alive
+      Server:
+      - cloudflare
+      X-Xss-Protection:
+      - 1; mode=block
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Access-Control-Allow-Origin:
+      - "*"
+      Etag:
+      - W/"1286-d5yaMCcV80UOtTAqOZU9wmAvzeA"
+      X-Proxy-Cache:
+      - MISS
+      Cache-Control:
+      - public, max-age=7776000, immutable
+      X-Frame-Options:
+      - SAMEORIGIN
+      Age:
+      - '23'
+      Cf-Cache-Status:
+      - HIT
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=vsCWJ3uJcNj3blVVyNLBTlr0qJI2zYQ1zZxDHl8iWOKLDJkMlLwO0d6KFsfBAHByd3yKE%2Bk2IEG8M7iqlOfp5QcKKEF7aCfIvB7WFtYKSsubQMCwojk8ZvPioF03dUAVu%2F8Mh9JZHwHuKw8Xvra1IIR5"}]}'
+      Expect-Ct:
+      - max-age=86400, enforce
+      Referrer-Policy:
+      - same-origin
+      X-Content-Type-Options:
+      - nosniff
+      Cf-Ray:
+      - a63fba1b7ac41974-DFW
+      Alt-Svc:
+      - h3=":443"; ma=86400
+    body:
+      encoding: ASCII-8BIT
+      string: !binary |-
+        eyJpbmZvIjp7ImNvdW50IjoyOSwicGFnZXMiOjIsIm5leHQiOm51bGwsInByZXYiOiJodHRwczovL3JpY2thbmRtb3J0eWFwaS5jb20vYXBpL2NoYXJhY3Rlcj9wYWdlPTEmbmFtZT1yaWNrJnN0YXR1cz1hbGl2ZSJ9LCJyZXN1bHRzIjpbeyJpZCI6NDg1LCJuYW1lIjoiTW9kZXJuIFJpY2siLCJzdGF0dXMiOiJBbGl2ZSIsInNwZWNpZXMiOiJIdW1hbiIsInR5cGUiOiIiLCJnZW5kZXIiOiJNYWxlIiwib3JpZ2luIjp7Im5hbWUiOiJ1bmtub3duIiwidXJsIjoiIn0sImxvY2F0aW9uIjp7Im5hbWUiOiJDaXRhZGVsIG9mIFJpY2tzIiwidXJsIjoiaHR0cHM6Ly9yaWNrYW5kbW9ydHlhcGkuY29tL2FwaS9sb2NhdGlvbi8zIn0sImltYWdlIjoiaHR0cHM6Ly9yaWNrYW5kbW9ydHlhcGkuY29tL2FwaS9jaGFyYWN0ZXIvYXZhdGFyLzQ4NS5qcGVnIiwiZXBpc29kZSI6WyJodHRwczovL3JpY2thbmRtb3J0eWFwaS5jb20vYXBpL2VwaXNvZGUvMjgiXSwidXJsIjoiaHR0cHM6Ly9yaWNrYW5kbW9ydHlhcGkuY29tL2FwaS9jaGFyYWN0ZXIvNDg1IiwiY3JlYXRlZCI6IjIwMTgtMDUtMjJUMTc6MzY6NTYuOTI1WiJ9LHsiaWQiOjUwMywibmFtZSI6IkZhc2Npc3QgU2hyaW1wIFJpY2siLCJzdGF0dXMiOiJBbGl2ZSIsInNwZWNpZXMiOiJBbmltYWwiLCJ0eXBlIjoiU2hyaW1wIiwiZ2VuZGVyIjoiTWFsZSIsIm9yaWdpbiI6eyJuYW1lIjoiRWFydGggKEZhc2Npc3QgU2hyaW1wIERpbWVuc2lvbikiLCJ1cmwiOiJodHRwczovL3JpY2thbmRtb3J0eWFwaS5jb20vYXBpL2xvY2F0aW9uLzgwIn0sImxvY2F0aW9uIjp7Im5hbWUiOiJFYXJ0aCAoRmFzY2lzdCBTaHJpbXAgRGltZW5zaW9uKSIsInVybCI6Imh0dHBzOi8vcmlja2FuZG1vcnR5YXBpLmNvbS9hcGkvbG9jYXRpb24vODAifSwiaW1hZ2UiOiJodHRwczovL3JpY2thbmRtb3J0eWFwaS5jb20vYXBpL2NoYXJhY3Rlci9hdmF0YXIvNTAzLmpwZWciLCJlcGlzb2RlIjpbImh0dHBzOi8vcmlja2FuZG1vcnR5YXBpLmNvbS9hcGkvZXBpc29kZS8zMiJdLCJ1cmwiOiJodHRwczovL3JpY2thbmRtb3J0eWFwaS5jb20vYXBpL2NoYXJhY3Rlci81MDMiLCJjcmVhdGVkIjoiMjAyMC0wNS0wMlQxMTo1Mzo0Ni4yMjlaIn0seyJpZCI6NTA3LCJuYW1lIjoiRmFzY2lzdCBUZWRkeSBCZWFyIFJpY2siLCJzdGF0dXMiOiJBbGl2ZSIsInNwZWNpZXMiOiJBbmltYWwiLCJ0eXBlIjoiVGVkZHkgQmVhciIsImdlbmRlciI6Ik1hbGUiLCJvcmlnaW4iOnsibmFtZSI6IkVhcnRoIChGYXNjaXN0IFRlZGR5IEJlYXIgRGltZW5zaW9uKSIsInVybCI6Imh0dHBzOi8vcmlja2FuZG1vcnR5YXBpLmNvbS9hcGkvbG9jYXRpb24vODEifSwibG9jYXRpb24iOnsibmFtZSI6IkVhcnRoIChGYXNjaXN0IFRlZGR5IEJlYXIgRGltZW5zaW9uKSIsInVybCI6Imh0dHBzOi8vcmlja2FuZG1vcnR5YXBpLmNvbS9hcGkvbG9jYXRpb24vODEifSwiaW1hZ2UiOiJodHRwczovL3JpY2thbmRtb3J0eWFwaS5jb20vYXBpL2NoYXJhY3Rlci9hdmF0YXIvNTA3LmpwZWciLCJlcGlzb2RlIjpbImh0dHBzOi8vcmlja2FuZG1vcnR5YXBpLmNvbS9hcGkvZXBpc29kZS8zMiJdLCJ1cmwiOiJodHRwczovL3JpY2thbmRtb3J0eWFwaS5jb20vYXBpL2NoYXJhY3Rlci81MDciLCJjcmVhdGVkIjoiMjAyMC0wNS0wMlQxMjoxODoyMy4zNDZaIn0seyJpZCI6NTE2LCJuYW1lIjoiV2FzcCBSaWNrIiwic3RhdHVzIjoiQWxpdmUiLCJzcGVjaWVzIjoiQW5pbWFsIiwidHlwZSI6Ildhc3AiLCJnZW5kZXIiOiJNYWxlIiwib3JpZ2luIjp7Im5hbWUiOiJFYXJ0aCAoV2FzcCBEaW1lbnNpb24pIiwidXJsIjoiaHR0cHM6Ly9yaWNrYW5kbW9ydHlhcGkuY29tL2FwaS9sb2NhdGlvbi84MiJ9LCJsb2NhdGlvbiI6eyJuYW1lIjoiRWFydGggKFJlcGxhY2VtZW50IERpbWVuc2lvbikiLCJ1cmwiOiJodHRwczovL3JpY2thbmRtb3J0eWFwaS5jb20vYXBpL2xvY2F0aW9uLzIwIn0sImltYWdlIjoiaHR0cHM6Ly9yaWNrYW5kbW9ydHlhcGkuY29tL2FwaS9jaGFyYWN0ZXIvYXZhdGFyLzUxNi5qcGVnIiwiZXBpc29kZSI6WyJodHRwczovL3JpY2thbmRtb3J0eWFwaS5jb20vYXBpL2VwaXNvZGUvMzIiXSwidXJsIjoiaHR0cHM6Ly9yaWNrYW5kbW9ydHlhcGkuY29tL2FwaS9jaGFyYWN0ZXIvNTE2IiwiY3JlYXRlZCI6IjIwMjAtMDUtMDJUMTI6MzY6NDcuODcyWiJ9LHsiaWQiOjYzMSwibmFtZSI6IlJpY2sgU2FuY2hleiIsInN0YXR1cyI6IkFsaXZlIiwic3BlY2llcyI6Ikh1bWFuIiwidHlwZSI6IlNvdWxsZXNzIFB1cHBldCIsImdlbmRlciI6Ik1hbGUiLCJvcmlnaW4iOnsibmFtZSI6IlN0b3J5IFRyYWluIiwidXJsIjoiaHR0cHM6Ly9yaWNrYW5kbW9ydHlhcGkuY29tL2FwaS9sb2NhdGlvbi85NiJ9LCJsb2NhdGlvbiI6eyJuYW1lIjoiU3RvcnkgVHJhaW4iLCJ1cmwiOiJodHRwczovL3JpY2thbmRtb3J0eWFwaS5jb20vYXBpL2xvY2F0aW9uLzk2In0sImltYWdlIjoiaHR0cHM6Ly9yaWNrYW5kbW9ydHlhcGkuY29tL2FwaS9jaGFyYWN0ZXIvYXZhdGFyLzYzMS5qcGVnIiwiZXBpc29kZSI6WyJodHRwczovL3JpY2thbmRtb3J0eWFwaS5jb20vYXBpL2VwaXNvZGUvMzciXSwidXJsIjoiaHR0cHM6Ly9yaWNrYW5kbW9ydHlhcGkuY29tL2FwaS9jaGFyYWN0ZXIvNjMxIiwiY3JlYXRlZCI6IjIwMjAtMDgtMDZUMTY6Mzk6MDguNDg1WiJ9LHsiaWQiOjYzOCwibmFtZSI6IlJpY2vigJlzIERpc2d1aXNlIiwic3RhdHVzIjoiQWxpdmUiLCJzcGVjaWVzIjoiSHVtYW4iLCJ0eXBlIjoiU291bGxlc3MgUHVwcGV0IiwiZ2VuZGVyIjoiTWFsZSIsIm9yaWdpbiI6eyJuYW1lIjoiU3RvcnkgVHJhaW4iLCJ1cmwiOiJodHRwczovL3JpY2thbmRtb3J0eWFwaS5jb20vYXBpL2xvY2F0aW9uLzk2In0sImxvY2F0aW9uIjp7Im5hbWUiOiJTdG9yeSBUcmFpbiIsInVybCI6Imh0dHBzOi8vcmlja2FuZG1vcnR5YXBpLmNvbS9hcGkvbG9jYXRpb24vOTYifSwiaW1hZ2UiOiJodHRwczovL3JpY2thbmRtb3J0eWFwaS5jb20vYXBpL2NoYXJhY3Rlci9hdmF0YXIvNjM4LmpwZWciLCJlcGlzb2RlIjpbImh0dHBzOi8vcmlja2FuZG1vcnR5YXBpLmNvbS9hcGkvZXBpc29kZS8zNyJdLCJ1cmwiOiJodHRwczovL3JpY2thbmRtb3J0eWFwaS5jb20vYXBpL2NoYXJhY3Rlci82MzgiLCJjcmVhdGVkIjoiMjAyMC0wOC0wNlQxNjo1MDoxMC40NDdaIn0seyJpZCI6NzYwLCJuYW1lIjoiVHVya2V5IFJpY2siLCJzdGF0dXMiOiJBbGl2ZSIsInNwZWNpZXMiOiJBbmltYWwiLCJ0eXBlIjoiVHVya2V5IiwiZ2VuZGVyIjoiTWFsZSIsIm9yaWdpbiI6eyJuYW1lIjoiRWFydGggKFJlcGxhY2VtZW50IERpbWVuc2lvbikiLCJ1cmwiOiJodHRwczovL3JpY2thbmRtb3J0eWFwaS5jb20vYXBpL2xvY2F0aW9uLzIwIn0sImxvY2F0aW9uIjp7Im5hbWUiOiJFYXJ0aCAoUmVwbGFjZW1lbnQgRGltZW5zaW9uKSIsInVybCI6Imh0dHBzOi8vcmlja2FuZG1vcnR5YXBpLmNvbS9hcGkvbG9jYXRpb24vMjAifSwiaW1hZ2UiOiJodHRwczovL3JpY2thbmRtb3J0eWFwaS5jb20vYXBpL2NoYXJhY3Rlci9hdmF0YXIvNzYwLmpwZWciLCJlcGlzb2RlIjpbImh0dHBzOi8vcmlja2FuZG1vcnR5YXBpLmNvbS9hcGkvZXBpc29kZS80NyJdLCJ1cmwiOiJodHRwczovL3JpY2thbmRtb3J0eWFwaS5jb20vYXBpL2NoYXJhY3Rlci83NjAiLCJjcmVhdGVkIjoiMjAyMS0xMC0xN1QxNTowMjozOC4wODFaIn0seyJpZCI6Nzc5LCJuYW1lIjoiWW91bmcgTWVtb3J5IFJpY2siLCJzdGF0dXMiOiJBbGl2ZSIsInNwZWNpZXMiOiJIdW1hbiIsInR5cGUiOiJNZW1vcnkiLCJnZW5kZXIiOiJNYWxlIiwib3JpZ2luIjp7Im5hbWUiOiJCaXJkcGVyc29uJ3MgQ29uc2Npb3VzbmVzcyIsInVybCI6Imh0dHBzOi8vcmlja2FuZG1vcnR5YXBpLmNvbS9hcGkvbG9jYXRpb24vMTIwIn0sImxvY2F0aW9uIjp7Im5hbWUiOiJSaWNrJ3MgTWVtb3JpZXMiLCJ1cmwiOiJodHRwczovL3JpY2thbmRtb3J0eWFwaS5jb20vYXBpL2xvY2F0aW9uLzEyNiJ9LCJpbWFnZSI6Imh0dHBzOi8vcmlja2FuZG1vcnR5YXBpLmNvbS9hcGkvY2hhcmFjdGVyL2F2YXRhci83NzkuanBlZyIsImVwaXNvZGUiOlsiaHR0cHM6Ly9yaWNrYW5kbW9ydHlhcGkuY29tL2FwaS9lcGlzb2RlLzQ5Il0sInVybCI6Imh0dHBzOi8vcmlja2FuZG1vcnR5YXBpLmNvbS9hcGkvY2hhcmFjdGVyLzc3OSIsImNyZWF0ZWQiOiIyMDIxLTEwLTI1VDA5OjEyOjM2LjIxMFoifSx7ImlkIjo3ODEsIm5hbWUiOiJSaWNrJ3MgR2FyYWdlIiwic3RhdHVzIjoiQWxpdmUiLCJzcGVjaWVzIjoiUm9ib3QiLCJ0eXBlIjoiQXJ0aWZpY2lhbCBJbnRlbGxpZ2VuY2UiLCJnZW5kZXIiOiJGZW1hbGUiLCJvcmlnaW4iOnsibmFtZSI6IkVhcnRoIChSZXBsYWNlbWVudCBEaW1lbnNpb24pIiwidXJsIjoiaHR0cHM6Ly9yaWNrYW5kbW9ydHlhcGkuY29tL2FwaS9sb2NhdGlvbi8yMCJ9LCJsb2NhdGlvbiI6eyJuYW1lIjoiRWFydGggKFJlcGxhY2VtZW50IERpbWVuc2lvbikiLCJ1cmwiOiJodHRwczovL3JpY2thbmRtb3J0eWFwaS5jb20vYXBpL2xvY2F0aW9uLzIwIn0sImltYWdlIjoiaHR0cHM6Ly9yaWNrYW5kbW9ydHlhcGkuY29tL2FwaS9jaGFyYWN0ZXIvYXZhdGFyLzc4MS5qcGVnIiwiZXBpc29kZSI6WyJodHRwczovL3JpY2thbmRtb3J0eWFwaS5jb20vYXBpL2VwaXNvZGUvNDkiXSwidXJsIjoiaHR0cHM6Ly9yaWNrYW5kbW9ydHlhcGkuY29tL2FwaS9jaGFyYWN0ZXIvNzgxIiwiY3JlYXRlZCI6IjIwMjEtMTAtMjVUMDk6MTg6NDguMTg4WiJ9XX0=
+  recorded_at: Thu, 03 Dec 2026 04:11:22 GMT
+recorded_with: VCR 6.4.1

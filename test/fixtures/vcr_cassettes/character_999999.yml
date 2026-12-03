@@ -1,0 +1,67 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: https://rickandmortyapi.com/api/character/999999
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - application/json
+      User-Agent:
+      - rick_and_morty-ruby/0.2.0
+      Host:
+      - rickandmortyapi.com
+  response:
+    status:
+      code: 404
+      message: Not Found
+    headers:
+      Date:
+      - Thu, 03 Dec 2026 04:10:59 GMT
+      Content-Type:
+      - application/json; charset=utf-8
+      Content-Length:
+      - '31'
+      Connection:
+      - keep-alive
+      Server:
+      - cloudflare
+      X-Xss-Protection:
+      - 1; mode=block
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Access-Control-Allow-Origin:
+      - "*"
+      Etag:
+      - W/"1f-t9l5xVmJZaPHJIukjZQ7Mw4gpG8"
+      X-Proxy-Cache:
+      - MISS
+      Cache-Control:
+      - public, max-age=7776000, immutable
+      Age:
+      - '6636326'
+      Cf-Cache-Status:
+      - HIT
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=7VjY4sppD6fOLuzSsbMZhq3rgDxh%2Fwen8DnvhSt67zS84noj59BVZlwJ2WQVVTtc2r8pdMmdo1H2mzuwroVQ5CNh%2FTGcZG%2B7Sic%2F46p0uPYIEJ3KGdeXUcUH3%2Bui8xG1PW31JKgZu6CyZ3ZrCcOAEFko"}]}'
+      Expect-Ct:
+      - max-age=86400, enforce
+      Referrer-Policy:
+      - same-origin
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+      Cf-Ray:
+      - a63fb98b6a782d29-DFW
+      Alt-Svc:
+      - h3=":443"; ma=86400
+    body:
+      encoding: UTF-8
+      string: '{"error":"Character not found"}'
+  recorded_at: Thu, 03 Dec 2026 04:10:59 GMT
+recorded_with: VCR 6.4.1
