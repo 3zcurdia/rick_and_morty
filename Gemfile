@@ -14,7 +14,7 @@ end
 
 group :development, :test do
   gem "minitest", "~> 6.0"
-  gem "simplecov", "~> 1.0", require: false
+  gem "simplecov", "~> 1.3", require: false
   gem "vcr", "~> 6.3"
   gem "webmock", ">= 3.25"
 end
